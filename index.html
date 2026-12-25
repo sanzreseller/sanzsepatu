@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lima Warna, koleksi sneaker high-top</title>
+<meta name="claude:search" content="Website koleksi sneaker high-top dalam lima warna. Pengunjung menggeser foto sepatu, melihat tab tiap warna, detail bahan, ulasan contoh, dan cara membeli. Tampilan sinematik dengan animasi scroll.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--c:#c0142b;--e:cubic-bezier(.7,0,.15,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 Figtree,system-ui,sans-serif;color:#15161a;background:#fff}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:.98;letter-spacing:-.025em;text-shadow:0 2px 14px #0002}
+h1{font-size:clamp(2.4rem,4vw,4.6rem)}h2{font-size:clamp(2rem,4vw,4rem)}h3{font-size:1.6rem}
+img{display:block;width:100%;user-select:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid #4b8dff;outline-offset:4px}
+nav{position:fixed;z-index:20;top:env(safe-area-inset-top,0px);left:0;right:0;display:flex;justify-content:center;gap:clamp(14px,3vw,40px);padding:16px;mix-blend-mode:difference;color:#fff}
+nav a{text-decoration:none;font-weight:600;font-size:.92rem}
+section{position:relative;min-height:100vh;min-height:100svh;overflow:clip}
+.round{width:52px;height:52px;border-radius:50%;border:1.5px solid currentColor;font-size:1.3rem;transition:.25s}
+.round:hover{transform:scale(1.1)}
+.dots{display:flex;gap:6px;justify-content:center;align-items:center}
+.dots button{width:36px;height:36px;border-radius:50%;background:var(--d);border:9px solid transparent;background-clip:padding-box;transition:.3s}
+.dots button[aria-current=true]{border-width:3px}
+.stand{position:absolute;left:4%;right:4%;bottom:-6%;height:13%;border-radius:50%;background:linear-gradient(#fff,#e4e5ea);box-shadow:0 14px 0 #d5d7de,0 40px 40px -8px #0004}
+.stand:after{content:"";position:absolute;inset:25% 14%;border-radius:50%;background:#0003;filter:blur(10px)}
+.shoe{position:relative;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}
+
+#koleksi{height:100vh;height:100svh;min-height:600px;display:grid;grid-template-columns:25% 1fr 25%;align-items:center}
+.side{position:relative;z-index:8;padding:0 3vw;pointer-events:none}
+.side p{margin-top:18px}
+.stage{position:absolute;inset:0;touch-action:pan-y;cursor:grab}
+.item{position:absolute;left:50%;top:50%;width:min(36vw,70vh);transition:transform 1s var(--e),filter 1s var(--e),opacity 1s var(--e)}
+.ctrl{position:absolute;z-index:9;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:18px;align-items:center}
+.sw>*{animation:in .8s var(--e) both}.sw>*+*{animation-delay:.1s}
+@keyframes in{from{opacity:0;transform:translateY(28px);filter:blur(8px)}}
+
+#seri{scroll-margin-top:-80vh;height:320vh;overflow:visible;background:#fff}
+.stick{position:sticky;top:0;height:100vh;height:100svh;overflow:clip;display:flex;flex-direction:column;padding:70px 5vw 24px;background:radial-gradient(circle at 50% 65%,color-mix(in srgb,var(--c) 22%,#fff),#fff 62%);transition:background .6s}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.tabs button{text-align:left;font-weight:600;padding:8px 0;border-bottom:4px solid var(--d);color:color-mix(in srgb,var(--d) 75%,#000);transition:border-width .3s}.tabs button>*{opacity:.6}.tabs [aria-selected=true]>*{opacity:1}
+.tabs button b{display:block;font:800 1.8rem 'Bricolage Grotesque',sans-serif}
+.tabs button[aria-selected=true]{border-bottom-width:10px}
+.panel{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1.3fr 1fr;align-items:center;gap:2vw}
+.panel .mid{position:relative;width:min(100%,62vh);margin:auto}
+.panel dt{font-weight:600;color:color-mix(in srgb,var(--c) 75%,#000)}.panel dd{margin-bottom:16px}
+
+#ulasan{background:#090a10;color:#fff;display:grid;grid-template-columns:1fr 1.1fr;gap:5vw;align-items:center;padding:90px 6vw}
+.orb{position:absolute;width:44vw;aspect-ratio:1;border-radius:50%;background:radial-gradient(var(--d),transparent 68%);animation:float 11s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(8vw,-10vh) scale(1.2)}}
+.bg{position:absolute;width:38vw;left:32vw;top:12vh;opacity:.7;transform:rotate(-12deg)}
+.loc,.glass{position:relative}
+.glass{padding:clamp(22px,3vw,44px);border-radius:32px;background:linear-gradient(135deg,#ffffff24,#ffffff0a);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid #ffffff40;box-shadow:inset 0 1px #fff6,0 40px 80px #0008}
+blockquote{padding:18px 0;border-bottom:1px solid #ffffff2b}
+cite{font-style:normal;font-size:.85rem;opacity:.75}
+.go{display:inline-block;margin-top:22px;padding:13px 28px;border-radius:99px;background:#fff;color:#111;font-weight:600;text-decoration:none;transition:.25s}
+.go:hover{transform:translateY(-3px);box-shadow:0 12px 26px #0004}
+
+#detail,.wipe{background:var(--b);color:#fff}
+#detail{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;gap:2vw;padding:70px 4vw 90px}
+.wipe{position:absolute;inset:0;clip-path:circle(0 at 50% 60%);pointer-events:none}
+#detail>div:not(.wipe){position:relative;z-index:2}
+#detail .mid{width:min(100%,72vh);margin:auto;background:radial-gradient(#fff6,transparent 68%)}
+.foto{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.foto i{flex:none;width:clamp(86px,8.5vw,140px);aspect-ratio:1;border-radius:50%;background-color:#fff;background-repeat:no-repeat;box-shadow:0 12px 26px #0004;transition:transform .4s}
+.foto i:hover{transform:scale(1.15)}
+
+#beli{display:flex;flex-direction:column;justify-content:center;gap:6vh;padding:90px 7vw 40px}
+ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:3vw}
+ol li b{display:block;font:800 clamp(4rem,8vw,8rem)/1 'Bricolage Grotesque',sans-serif;color:transparent;-webkit-text-stroke:1.5px #15161a}
+.kontak{display:flex;flex-wrap:wrap;gap:12px 48px;font:700 clamp(1.3rem,2.4vw,2.2rem) 'Bricolage Grotesque',sans-serif}
+.kontak a{text-underline-offset:8px;text-decoration-thickness:2px}
+#beli .go{background:#15161a;color:#fff;align-self:flex-start;margin:0}
+
+@media(max-width:860px){
+#koleksi{display:flex;flex-direction:column;justify-content:space-between;padding:58px 0 80px;min-height:680px}
+.side{padding:0 22px;text-align:center}.side p{margin-top:6px;font-size:.9rem;line-height:1.5}
+.stage{top:4%}.item{width:min(78vw,44vh)}
+#seri{height:auto;scroll-margin:0}.stick{position:static;height:auto;padding:64px 20px 40px}
+.tabs{gap:6px}.tabs span{font-size:.7rem}
+.panel,#detail,#ulasan{grid-template-columns:1fr}
+.panel .mid{order:-1;width:min(100%,400px);margin-bottom:30px}
+#detail .mid{order:-1;width:min(100%,400px)}
+ol{grid-template-columns:1fr 1fr}.bg{width:90vw;left:5vw}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#koleksi">Koleksi</a><a href="#seri">Warna</a><a href="#ulasan">Ulasan</a><a href="#detail">Detail</a><a href="#beli">Beli</a></nav>
+
+<section id="koleksi" aria-roledescription="carousel">
+  <div class="side sw" id="kiri"></div>
+  <div class="stage" id="stage"></div>
+  <span></span>
+  <div class="side sw" id="kanan"></div>
+  <div class="ctrl"><button class="round" id="prev" aria-label="Sepatu sebelumnya">‹</button><div class="dots"></div><button class="round" id="next" aria-label="Sepatu berikutnya">›</button></div>
+</section>
+
+<section id="seri"><div class="stick"><div class="tabs" role="tablist"></div><div class="panel" role="tabpanel"><div class="ptx"></div><div class="mid"><div class="stand"></div><img class="shoe" id="pimg" alt=""></div><dl class="pdl"></dl></div></div></section>
+
+<section id="ulasan">
+  <i class="orb" style="--d:#1565e8;left:-12vw;top:-10vh"></i><i class="orb" style="--d:#c0142b;right:-8vw;bottom:-15vh"></i><i class="orb" style="--d:#e9a400;left:30vw;bottom:-25vh;width:30vw"></i>
+  <img class="bg shoe" src="img/merah.webp" alt="">
+  <div class="loc"><h2>Mampir dan coba langsung</h2><p style="margin:22px 0">Alamat toko: isi alamat lengkapmu di sini.<br>Jam buka: isi hari dan jam operasional.</p><a class="go" id="maps">Buka lokasi di Maps</a></div>
+  <div class="glass"><h3>Kata pembeli</h3>
+    <blockquote>“Ukurannya pas, dan CS-nya sabar bantu pilih nomor.”<br><cite>Contoh ulasan 1</cite></blockquote>
+    <blockquote>“Warnanya sama seperti di foto, kemasannya rapi.”<br><cite>Contoh ulasan 2</cite></blockquote>
+    <blockquote>“Balasan chat cepat, proses pesannya gampang.”<br><cite>Contoh ulasan 3</cite></blockquote>
+    <a class="go wa">Chat CS kami</a></div>
+</section>
+
+<section id="detail" style="--b:#c0142b"><div class="wipe"></div><div class="dtx"></div><div class="mid"><div class="stand"></div><img class="shoe" id="dimg" alt=""></div><div class="dfoto"></div>
+  <div style="position:absolute;bottom:18px;left:0;right:0;display:flex;justify-content:center;gap:18px;align-items:center;z-index:3"><button class="round" id="dp" aria-label="Warna sebelumnya">‹</button><span id="dname" style="min-width:120px;text-align:center;font-weight:600"></span><button class="round" id="dn" aria-label="Warna berikutnya">›</button></div>
+</section>
+
+<section id="beli">
+  <h2>Cara membeli</h2>
+  <ol><li><b>1</b><h3>Pilih warna</h3><p>Tentukan warna favoritmu dari lima pilihan.</p></li><li><b>2</b><h3>Chat ukuran</h3><p>Kirim warna dan panjang kakimu (cm) ke CS.</p></li><li><b>3</b><h3>Bayar</h3><p>CS mengirim total harga dan cara pembayaran.</p></li><li><b>4</b><h3>Terima</h3><p>Ambil di toko atau tunggu paketmu tiba.</p></li></ol>
+  <div class="kontak"><a class="wa">WhatsApp</a><a id="ig">Instagram</a><a id="mail">Email</a></div>
+  <a class="go" href="#koleksi">Pilih sepatu lagi</a>
+  <p id="info" role="status"></p>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+// ISI DATA TOKOMU DI SINI
+const TOKO={wa:'',ig:'',email:'',maps:''};
+const S=[
+['merah','Merah','#c0142b','#b31228','Klasik yang paling berani','Panel merah, dasar putih, dan garis samping hitam. Kontrasnya langsung terlihat dari jauh.','Kaus putih, jeans biru gelap'],
+['biru','Biru','#1565e8','#0f4fc4','Tegas dan segar','Biru terang membingkai putih bersih, diikat tali hitam yang membuatnya tetap tenang.','Celana krem, hoodie abu-abu'],
+['kuning','Kuning','#e09c00','#9c6a00','Cerah tanpa minta izin','Kuning hangat dengan aksen hitam untuk kamu yang ingin sepatunya jadi pusat gaya.','Setelan serba hitam'],
+['hijau','Hijau','#17803d','#106130','Tenang tapi berkarakter','Hijau pekat bernuansa lapangan klasik, mudah dipadukan dengan warna netral.','Chino khaki, kemeja putih'],
+['pink','Pink','#e0548c','#b83a70','Lembut yang percaya diri','Pink manis bertemu hitam dan putih, ringan dipakai untuk gaya harian.','Rok atau celana denim muda']];
+const $=s=>document.querySelector(s),src=s=>`img/${s[0]}.webp`,n=S.length;
+let i=0,j=0,k=0,sx=null;
+
+$('#stage').innerHTML=S.map(s=>`<div class="item"><div class="stand"></div><img class="shoe" src="${src(s)}" alt="Sneaker high-top ${s[1]} di kaki manekin" draggable="false"></div>`).join('');
+const items=[...document.querySelectorAll('.item')];
+function go(x){
+  i=(x+n)%n;const s=S[i],m=innerWidth<=860;
+  items.forEach((el,a)=>{const d=(a-i+n+2)%n-2,q=Math.abs(d);
+    el.style.transform=`translate(-50%,-52%) translateX(${Math.sign(d)*[0,m?52:22,m?70:34][q]}vw) scale(${[1,.72,.56][q]})`;
+    el.style.filter=`blur(${[0,2.5,7][q]}px)`;el.style.opacity=[1,.85,.5][q];el.style.zIndex=5-q;el.onclick=()=>q&&go(a)});
+  $('#kiri').innerHTML=`<h1>Air Jordan 1<br>High ${s[1]}</h1><p style="font-size:1.15rem">${s[4]}</p>`;
+  $('#kanan').innerHTML=`<h3>Tentang sepatu ini</h3><p>${s[5]}</p><p><b>Cocok dengan:</b> ${s[6]}.</p>`;
+  dots.forEach((b,a)=>b.setAttribute('aria-current',a==i));
+}
+$('.dots').innerHTML=S.map(s=>`<button style="--d:${s[2]}" aria-label="${s[1]}"></button>`).join('');
+const dots=[...document.querySelectorAll('.dots button')];
+dots.forEach((b,a)=>b.onclick=()=>go(a));
+$('#prev').onclick=()=>go(i-1);$('#next').onclick=()=>go(i+1);
+$('#stage').onpointerdown=e=>sx=e.clientX;
+addEventListener('pointerup',e=>{if(sx!=null&&Math.abs(e.clientX-sx)>40)go(i+(e.clientX<sx?1:-1));sx=null});
+addEventListener('pointercancel',()=>sx=null);
+addEventListener('keydown',e=>{if(scrollY<innerHeight/2){if(e.key=='ArrowRight')go(i+1);if(e.key=='ArrowLeft')go(i-1)}});
+addEventListener('resize',()=>go(i));
+
+$('.tabs').innerHTML=S.map((s,a)=>`<button role="tab" style="--d:${s[2]}"><b>${a+1}</b><span>${s[1]}</span></button>`).join('');
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function tab(a){
+  j=a;const s=S[a];$('.stick').style.setProperty('--c',s[2]);
+  tabs.forEach((t,b)=>t.setAttribute('aria-selected',a==b));
+  $('.ptx').innerHTML=`<div class="sw"><h2>${s[1]}</h2><h3 style="margin:12px 0">${s[4]}</h3><p>${s[5]}</p></div>`;
+  $('.pdl').innerHTML=`<div class="sw"><dt>Padu padan</dt><dd>${s[6]}</dd><dt>Potongan</dt><dd>High-top yang menutup mata kaki</dd><dt>Warna</dt><dd>${s[1]}, putih, dan hitam</dd></div>`;
+  $('#pimg').src=src(s);$('#pimg').alt='Sepatu '+s[1];
+  $('#pimg').animate([{opacity:0,transform:'translateX(90px) rotate(6deg)'},{opacity:1,transform:'none'}],{duration:700,easing:'cubic-bezier(.2,.8,.2,1)'});
+}
+tabs.forEach((t,a)=>t.onclick=()=>tab(a));
+
+// posisi potongan foto detail: [x, y, judul, keterangan] pada kanvas 900×1000
+const F=[[671,770,'Ujung berlubang','Lubang kecil membantu sirkulasi udara.'],[476,568,'Tali pipih hitam','Ikatan rapat dengan tampilan kontras.'],[221,838,'Sol bergerigi','Sol luar berwarna senada dengan panel.']],C=230;
+function paint(){
+  const s=S[k];$('#detail').style.setProperty('--b',s[3]);
+  $('.dtx').innerHTML=`<div class="sw"><h2>High ${s[1]}</h2><p style="margin-top:20px">${s[5]}</p><p>Panel bertekstur kulit, kerah hitam empuk, dan jahitan yang terlihat rapi di setiap sambungan.</p><a class="go" href="#beli">Cara membeli</a></div>`;
+  $('.dfoto').innerHTML='<div class="sw">'+F.map(f=>`<div class="foto"><i role="img" aria-label="${f[2]}" style="background-image:url(${src(s)});background-size:${90000/C}% auto;background-position:${(f[0]-C/2)/(900-C)*100}% ${(f[1]-C/2)/(1000-C)*100}%"></i><p><b>${f[2]}</b><br>${f[3]}</p></div>`).join('')+'</div>';
+  $('#dimg').src=src(s);$('#dimg').alt='Sepatu '+s[1];$('#dname').textContent=s[1];
+  $('#dimg').animate([{opacity:0,transform:'translateY(-60px) scale(1.12)'},{opacity:1,transform:'none'}],{duration:800,easing:'cubic-bezier(.2,.8,.2,1)'});
+}
+let busy=false;
+async function det(x){
+  if(busy)return;busy=true;k=(x+n)%n;const w=$('.wipe');w.style.setProperty('--b',S[k][3]);
+  const a=w.animate({clipPath:['circle(0% at 50% 60%)','circle(150% at 50% 60%)']},{duration:750,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'});
+  await a.finished;paint();a.cancel();busy=false;
+}
+$('#dp').onclick=()=>det(k-1);$('#dn').onclick=()=>det(k+1);
+
+const link={wa:TOKO.wa&&`https://wa.me/${TOKO.wa}`,ig:TOKO.ig&&`https://instagram.com/${TOKO.ig}`,mail:TOKO.email&&`mailto:${TOKO.email}`,maps:TOKO.maps};
+for(const [key,sel] of [['wa','.wa'],['ig','#ig'],['mail','#mail'],['maps','#maps']])document.querySelectorAll(sel).forEach(el=>{
+  el.href=link[key]||'#beli';if(link[key]){el.target='_blank';el.rel='noopener'}else el.onclick=()=>$('#info').textContent='Kontak dan lokasi toko belum diisi.'});
+
+go(0);tab(0);paint();
+
+if(window.gsap&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add('(min-width:861px)',()=>{
+    const X=()=>innerWidth,Y=()=>innerHeight;
+    const parts=[[tabs[0],-1,0,0,-1],[tabs[1],0,1,0,-1],[tabs[2],0,1,0,-1],[tabs[3],0,1,0,-1],[tabs[4],1,0,0,-1],['.ptx',-1,0,-1,0],['.panel .mid',0,1,0,-1],['.pdl',1,0,1,0]];
+    const t=gsap.timeline({scrollTrigger:{trigger:'#seri',start:'top 75%',end:'bottom 40%',scrub:.8,invalidateOnRefresh:true}});
+    parts.forEach(([el,ix,iy,ox,oy],a)=>{
+      t.fromTo(el,{x:()=>ix*X(),y:()=>iy*Y(),opacity:0},{x:0,y:0,opacity:1,duration:1,ease:'power3.out'},a*.06);
+      t.to(el,{x:()=>ox*X(),y:()=>oy*Y(),opacity:0,duration:1,ease:'power2.in'},2.6+a*.03)});
+    gsap.from('.loc',{x:-300,opacity:0,scrollTrigger:{trigger:'#ulasan',start:'top 80%',end:'top 10%',scrub:1}});
+    gsap.from('.glass',{x:400,rotationY:-35,transformPerspective:900,opacity:0,scrollTrigger:{trigger:'#ulasan',start:'top 80%',end:'top 10%',scrub:1}});
+  });
+  gsap.from('ol li',{y:80,opacity:0,stagger:.15,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'ol',start:'top 85%'}});
+}
+</script>
+</body>
+</html>
